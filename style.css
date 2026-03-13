@@ -1,0 +1,137 @@
+.birthday-container {
+    text-align: center;
+    padding: 50px;
+    background-color: #d403a0;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.birthday-title {
+    font-size: 56px;
+    color: #0099ff;
+    margin-bottom: 24px;
+}
+
+.birthday-subtitle {
+    font-size: 28px;
+    color: #fff;
+    margin-bottom: 44px;
+}
+
+.name {
+    text-decoration: underline;
+    background-color: #d403a0;
+    font-size: 36px;
+    color: #ff00ff;
+    margin-bottom: 20px;
+}
+
+.wish {
+    font-size: 18px;
+    color: #fff;
+    margin-bottom: 30px;
+}
+
+.sender {
+    font-size: 24px;
+    color: #00f7ff;
+    margin-bottom: 20px;
+}
+
+.date {
+    font-size: 18px;
+    color: #000000;
+    margin-bottom: 20px;
+}
+
+.cake-image {
+    width: 50%;
+    display: block;
+    margin: 30px auto 0;
+    height: auto;
+}
+
+.cake-image:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+}
+
+.cake-text {
+    font-size: 18vh;
+    color: #fff;
+    margin-top: 20px;
+}
+
+.closing-text {
+    font-size: 18vh;
+    color: #fff;
+    margin-top: 30px;
+}
+
+.closing-name {
+    font-size: 24px;
+    color: #00f7ff;
+    margin-top: 10px;
+}
+
+@media (max-width: 768px) {
+    .birthday-container {
+        padding: 25px;
+    }
+    .birthday-title {
+        font-size: 34vh;
+    }
+    .birthday-subtitle {
+        font-size: 20vh;
+    }
+    .name {
+        font-size: 28vh;
+    }
+    .wish {
+        font-size: 16vh;
+    }
+    .sender {
+        font-size: 20vh;
+    }
+    .date {
+        font-size: 16vh;
+    }
+    .cake-image {
+        width: 80%;
+        margin-top: 20px;
+    }
+    .cake-text {
+        font-size: 14vh;
+    }
+}
+
+@media (max-width: 480px) {
+    .birthday-container {
+        padding: 16px;
+    }
+    .birthday-title {
+        font-size: 34vh;
+    }
+    .birthday-subtitle {
+        font-size: 24vh;
+    }
+    .name {
+        font-size: 28vh;
+    }
+    .wish {
+        font-size: 18vh;
+    }
+    .sender {
+        font-size: 20vh;
+    }
+    .date {
+        font-size: 18vh;
+    }
+    .cake-image {
+        width: 95%;
+        margin-top: 16px;
+    }
+    .cake-text {
+        font-size: 14vh;
+    }
+}
